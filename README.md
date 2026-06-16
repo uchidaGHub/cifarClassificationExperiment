@@ -25,3 +25,10 @@ Specific details of this experiment and findings can be found on the report: "ci
 - "models": contains files of models used for experiment.
 - "models/checkpoints": place to store checkpoints for model training or hyperparameter tuning.
 - "models/experiments": contains files which store tables of cross-validation results. 
+
+### Files
+- "cifarClassificationReport.pdf": Report which contains specific details of this experiment and result.
+- "dataset.py": Contains code to load and preprocess CIFAR10 dataset.
+- "main.py": Contains code to run experiments of training models, evaluating trained models, cross-validation, etc.
+- "model.py": Contains code for model implementations.
+- "utils.py": Contains code for model training, evaluation, plotting learning curves, and cross-validation. 
