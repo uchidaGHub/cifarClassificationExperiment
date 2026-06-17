@@ -22,8 +22,8 @@ Specific details of this experiment and findings can be found on the report: "ci
 ### Folders
 - "data": contains CIFAR10 dataset.
 - "figures": contains images of learning curves of all trained models.
-- "models": contains files of models used for experiment.
-- "models/checkpoints": place to store checkpoints for model training or hyperparameter tuning.
+- "models": contains files of models used during experiment.
+- "models/checkpoints": (created during experiments) place to store checkpoints for model training or hyperparameter tuning.
 - "models/experiments": contains files which store tables of cross-validation results. 
 
 ### Files
@@ -32,3 +32,15 @@ Specific details of this experiment and findings can be found on the report: "ci
 - "main.py": Contains code to run experiments of training models, evaluating trained models, cross-validation, etc.
 - "model.py": Contains code for model implementations.
 - "utils.py": Contains code for model training, evaluation, plotting learning curves, and cross-validation. 
+
+## How to run
+Run "main.py". It will display list of experiments. Then follow instructions on the prompt. 
+
+### Model Training
+- During training, progress will be saved to "models/checkpoints" after each iteration of optimization.
+- After training is complete, the model will be saved to "models" folder.
+
+### Cross Validation
+- CV is done for some models with list of selected hyperparameters.
+- The progress will be saved in "models/checkpoints", similarly to model training.
+- The CV results will be displayed as list of accuracy scores for each tested hyperparameters, and will NOT be saved. 
