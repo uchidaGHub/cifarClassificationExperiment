@@ -1,0 +1,21 @@
+# PyCharm
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Datasets
+data/
+
+# Trained models
+*.pth
+*.pt
+
+# Checkpoints
+models/checkpoints/
+
+# Optional
+.env
+venv/
+.venv/
